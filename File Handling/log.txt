@@ -1,0 +1,8 @@
+INFO: Application started
+ERROR: File not found
+WARNING: Low memory
+ERROR: Database connection failed
+INFO: User logged in
+ERROR: File permission denied
+WARNING: Disk space is low
+INFO: Application stopped
